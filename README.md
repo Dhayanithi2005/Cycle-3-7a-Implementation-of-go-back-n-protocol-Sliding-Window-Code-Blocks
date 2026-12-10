@@ -69,6 +69,9 @@ void main() {
 🖥️ Sample Output
 <img width="1210" height="984" alt="code block 1" src="https://github.com/user-attachments/assets/e8e4b6d8-7bb3-454e-8e02-6349c08a432a" />
 
+## Output
+<img width="1920" height="1080" alt="Screenshot 2026-12-05 101947" src="https://github.com/user-attachments/assets/86f99478-4f5a-478c-82ce-bb56b46230cd" />
+
 ✅ Result
 
 Thus, the Go-Back-N protocol using the sliding window technique was successfully implemented and verified.
